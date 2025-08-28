@@ -1,0 +1,107 @@
+
+h1{
+    text-align: center;
+    background-color: rgb(255, 217, 0);
+}
+body{
+    background-color: blueviolet;
+}
+
+h2 {
+    text-align: center;
+    background-color: rgb(22, 109, 4);
+}
+.styr{
+    width: 300px;
+    height: 300px;
+     transition-property: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.styr:hover{
+    scale:1.1;
+}
+
+.shralotan{
+display: flex;
+justify-content: center;
+gap: 30px;
+}
+
+h3{
+    text-align: center;
+    background-color: rgb(90, 0, 150);
+    color: yellowgreen;
+}
+
+.fpi{
+    width: 300px;
+    height: 300px;
+    transition-property: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+.fpi:hover{
+    scale: 1.1;
+}
+
+.scam{
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+    grid-template-rows: 300px 300px;
+    justify-content: center;
+    gap: 30px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+}
+
+.zolo{
+    width :1000px;
+    height: 315px;
+    gap:300px;
+    transition-property: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.zolo:hover{
+    scale: 1.203;
+}
+
+.stint{
+     width: 300px;
+    height: 300px;
+    transition-property: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+.stint:hover{
+    rotate: 1000deg;
+    scale: 1.1;
+
+}
+
+aside{
+    display: flex;
+    justify-content: center;
+}
+
+.add{
+    margin-top: 100px;
+    transition-property: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.add:hover{
+    scale: 1.3;
+}
